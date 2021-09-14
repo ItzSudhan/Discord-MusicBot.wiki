@@ -9,7 +9,7 @@
 ## Install nodejs + npm
 `sudo snap install node --classic --channel=14`
 
-# Actual Installation
+# Installation
 
 ## Configuration
 - run `git clone https://github.com/SudhanPlayz/Discord-MusicBot.git`
@@ -25,7 +25,7 @@ pass: "youshallnotpass"
 ```
 or [host your own](https://github.com/freyacodes/Lavalink)
 
-## Starting
+## Final steps
 - run `npm install`
 - start the bot with `node index.js`
 
