@@ -29,4 +29,40 @@ or [host your own](https://github.com/freyacodes/Lavalink)
 - run `npm install`
 - start the bot with `node index.js`
 
-## [missing] Setting up the Dashboard
+### Dashboard setup.
+> You can do this in 2 ways, with a custom domain or with your vps/server ip.
+
+### Dashboard with custom domain
+##### With Nginx
+
+Create a new file in `/etc/nginx/sites-available`
+> you can use whatever your favorite text editor, but I'll be using vim cause I'm used to it
+Do `vi /etc/nginx/sites-available/musicbot.conf`
+Then enter this example config
+```c
+server
+{
+    listen 80;
+    listen [::]:80;
+    server_name yourdomain.cynathans.com;
+    location / {
+          proxy_pass http://127.0.0.1:3000;
+    }
+
+        access_log /var/log/nginx/reverse-access.log;
+        error_log /var/log/nginx/reverse-error.log;
+}
+```
+> Replace `yourdomain.cynathans.com` with your domain
+
+##### [not done] With Apache
+
+### Dashboard with IP
+
+* open port 80, Then edit the `botconfig.js` and change the `Port` on line `5`, change it to 80, `Website` line `18` to `http://yourip.yes.number.only`
+
+![BangExample](https://i.imgur.com/4t4Zm2a.png)
+
+* Go to the Discord Developer Portal under the OAuth2 tab. Then put your server ip in this format `http://yourip.yes.number.only/api/callback`
+
+![Exampletm](https://i.imgur.com/JmxmdM0.png)
