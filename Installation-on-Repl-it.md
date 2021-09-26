@@ -19,7 +19,7 @@ Then you'll need to edit the `botconfig.js` and fill in the [Lavalink](https://g
 
 > If you want to host lavalink on replit you can check out this [repo](https://github.com/DarrenOfficial/lavalink-replit)
 
-### Then last but not least if you want to enable the dashboard function.
+### dashboard setup
 * Add your replit url into your `botconfig.js`
 
 ![Example](https://i.imgur.com/JBuNrSe.png)
