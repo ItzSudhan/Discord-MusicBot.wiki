@@ -37,6 +37,8 @@ or [host your own](https://github.com/freyacodes/Lavalink)
 
 Create a new file in `/etc/nginx/sites-available`
 > you can use whatever your favorite text editor, but I'll be using vim cause I'm used to it
+
+
 Do `vi /etc/nginx/sites-available/musicbot.conf`
 Then enter this example config
 ```c
