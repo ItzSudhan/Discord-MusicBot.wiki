@@ -6,8 +6,6 @@
 - save the bot token for later
 ## Grab a Spotify Client ID & Secret
 - login [here](https://developer.spotify.com/dashboard/) and create an application
-## Install nodejs + npm
-follow [those](https://github.com/nodesource/distributions) instructions
 
 # Installation
 
