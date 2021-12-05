@@ -17,13 +17,10 @@ follow [those](https://github.com/nodesource/distributions) instructions
 - edit the botconfig.js with the tokens from earlier
 
 ### lavalink
-use
-```
-host: "lava.link",
-port: 80,
-pass: "youshallnotpass"
-```
-or [host your own](https://github.com/freyacodes/Lavalink)
+use [public lavalink](https://lavalink-list.darrennathanael.com/)
+
+
+or [host your own](https://code.darrennathanael.com/how-to-lavalink)
 
 ## Final steps
 - run `npm install`
