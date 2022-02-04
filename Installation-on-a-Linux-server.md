@@ -41,7 +41,7 @@ Then enter this example config
 ```c
 server {
     listen 80;
-    server_name example.co,;
+    server_name example.com;
 
     location / {
         proxy_set_header   X-Forwarded-For $remote_addr;
