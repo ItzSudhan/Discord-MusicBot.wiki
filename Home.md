@@ -1,1 +1,1 @@
-Welcome to the Discord-MusicBot wiki!
+- [[Windows]]
